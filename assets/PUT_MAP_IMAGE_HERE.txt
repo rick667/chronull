@@ -1,0 +1,6 @@
+Put your map image here as: assets/maps.jpeg
+
+This project will try to load:
+- assets/maps.jpeg
+
+If the file is missing, the game falls back to a placeholder.

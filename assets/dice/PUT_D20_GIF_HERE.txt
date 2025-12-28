@@ -1,0 +1,3 @@
+O overlay de rolagem agora é um manômetro (desenhado via Pygame), então não precisa de GIF.
+
+Se você quiser reaproveitar esta pasta para assets futuros (ex.: sprites de HUD), pode deixar aqui.

@@ -1,0 +1,13 @@
+{
+  "max_length": 240,
+  "dialogue_max_length": 180,
+  "dialogue_candidates": 18,
+  "dialogue_quality_min": 0.44,
+  "dialogue_log": true,
+  "avoid_words": ["herói", "destino", "salvar", "chosen", "profecia"],
+  "punctuation_bias": "short",
+  "line_break_chance": 0.25,
+  "ellipsis_chance": 0.18,
+  "dialogue_line_break_chance": 0.10,
+  "dialogue_ellipsis_chance": 0.10
+}

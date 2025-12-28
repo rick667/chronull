@@ -1,0 +1,7 @@
+Coloque aqui 10–30 imagens base (PNG/JPG) de bustos humanos (cabeça+ombros), preferencialmente:
+- fundo simples
+- iluminação lateral (tipo foto/scan)
+- enquadramento parecido
+
+IMPORTANTE: use apenas imagens suas ou com licença livre (ex.: CC0/domínio público).
+O jogo vai escolher uma base por seed e aplicar dithering/ruído/"falhas" para gerar centenas de retratos coerentes.
